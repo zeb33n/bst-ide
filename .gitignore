@@ -1,3 +1,5 @@
 bstide
 include
 deps
+BinaryBSTide.AppDir/
+bstide.AppImage
